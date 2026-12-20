@@ -1,17 +1,8 @@
-> **Play it with Asciiverse.** With [av](https://asciiverse.sh), the Asciiverse
-> client:
->
-> Each game installs on its own:
->
-> | Game | With av | From a release archive |
-> |---|---|---|
-> | Zork I: The Great Underground Empire | `av install zork1` | `./zork1` |
-> | Zork II: The Wizard of Frobozz | `av install zork2` | `./zork2` |
-> | Zork III: The Dungeon Master | `av install zork3` | `./zork3` |
->
-> Start one with `av play <name>`.
->
-> The original README follows.
+<p align="center"><a href="https://asciiverse.sh"><img src="https://asciiverse.sh/img/logo.png" alt="Asciiverse: where text comes alive" width="396"></a></p>
+
+> Part of [Asciiverse](https://asciiverse.sh), a free collection of over 400 terminal games and programs, old and new, installed and launched by one small client, [av](https://asciiverse.sh/get-av.html). To play one: `av install zork1` (also `zork2`, `zork3`)
+
+The original README follows.
 
 # Zork I, II and III for Asciiverse
 
