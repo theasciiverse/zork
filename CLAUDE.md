@@ -14,3 +14,7 @@ original story files (MIT since 2025) packaged with Frotz. Catalog ids
 - Release: tag `v1-av.<n>` and push it.
 - Previews: `sh asciiverse/stage.sh zorkN` after building Frotz, then
   `python3 asciiverse/record-preview.py zorkN`.
+- Windows x64 and ARM64 (2026-12-22): the same Frotz Windows build as
+  theasciiverse/stories (asciiverse/frotz-windows.patch, win-compat.h,
+  win-pdcurses.sh; MSYS2, PDCurses 3.9, static) and its start program,
+  asciiverse/play.c, as `<story>.exe`; saves go to %APPDATA%\<story>.

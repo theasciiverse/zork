@@ -7,9 +7,15 @@ set -eu
 story=$1
 out=stage/$story
 rm -rf "$out" && mkdir -p "$out/lib"
-cp asciiverse/play "$out/$story"
-chmod 755 "$out/$story"
-cp build/frotz "$out/lib/frotz"
+if [ -f build/play.exe ]; then
+  # Windows: <story>.exe (asciiverse/play.c) starts lib/frotz.exe
+  cp build/play.exe "$out/$story.exe"
+  cp build/frotz.exe "$out/lib/frotz.exe"
+else
+  cp asciiverse/play "$out/$story"
+  chmod 755 "$out/$story"
+  cp build/frotz "$out/lib/frotz"
+fi
 cp "$story/$story.z3" "$out/"
 cp "$story/LICENSE" "$out/LICENSE"
 cp build/COPYING "$out/lib/COPYING.frotz"
